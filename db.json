@@ -3823,6 +3823,12 @@
       "name": "HTX Studio",
       "url": "https://www.youtube.com/@HTXStudio",
       "poster": "/posters/channels/htx.jpg"
+    },
+    {
+      "id": 1796905268326,
+      "name": "GothamChess",
+      "url": "https://www.youtube.com/@GothamChess/videos",
+      "poster": "/posters/channels/gothamchess.jpg"
     }
   ],
   "games": [

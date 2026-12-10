@@ -1,49 +1,57 @@
-/* styles.css - updated */
+/* styles.css - matte slate-teal aesthetic matching Nekotaku logo */
 :root {
-  --bg: rgb(5, 14, 60);
-  --bg-secondary: rgb(0, 36, 85);
-  --card: rgba(0, 36, 85, 0.4);
-  --accent: rgb(255, 56, 56);
-  --accent-dark: rgb(220, 0, 0);
-  --muted: #9aa8bd;
-  --glass: rgba(255,255,255,0.03);
+  --bg: #112a38;
+  --bg-secondary: #163646;
+  --card: #183b4c;
+  --card-bg-color: #183b4c;
+  --poster-bg: #0d212c;
+  --accent: #67c5d6;
+  --accent-dark: #48a9bb;
+  --text: #f0f6fa;
+  --muted: #93aebc;
+  --border: rgba(255, 255, 255, 0.08);
+  --border-hover: rgba(255, 255, 255, 0.16);
+  --glass: rgba(255, 255, 255, 0.06);
 }
 
-* { box-sizing: border-box; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; color: #e6eef8; }
-body { margin:0; background: linear-gradient(180deg,#071028 0%, #081124 100%); min-height:100vh; }
-header { display:flex; gap:16px; align-items:center; padding:16px 24px; background: rgba(0,0,0,0.2); border-bottom:1px solid rgba(255,255,255,0.03); position:sticky; top:0; z-index:10; }
-.logo { font-weight:700; font-size:18px; color:var(--accent); }
-.nav { margin-left: auto; display:flex; gap:12px; }
-.nav a { color:var(--muted); text-decoration:none; padding:8px 12px; border-radius:8px; }
-.nav a.active, .nav a:hover { background:var(--glass); color:#fff; }
+* { box-sizing: border-box; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; color: var(--text); }
+body { margin: 0; background: var(--bg); min-height: 100vh; line-height: 1.5; }
+header { display: flex; gap: 16px; align-items: center; padding: 14px 24px; background: #0e232f; border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 10; }
+.logo { font-weight: 700; font-size: 18px; color: var(--text); }
+.nav { margin-left: auto; display: flex; gap: 8px; }
+.nav a { color: var(--muted); text-decoration: none; padding: 8px 12px; border-radius: 8px; transition: background 0.15s ease, color 0.15s ease; }
+.nav a.active, .nav a:hover { background: var(--glass); color: var(--text); }
 
-.container { padding:28px; max-width:1100px; margin:0 auto; }
+.container { padding: 28px; max-width: 1100px; margin: 0 auto; }
 
-.home-section { display:flex; gap:24px; flex-wrap:wrap; }
-.card { background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:16px; border-radius:12px; box-shadow: 0 6px 18px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.03); }
+.home-section { display: flex; gap: 24px; flex-wrap: wrap; }
+.card { background: var(--card); padding: 16px; border-radius: 12px; box-shadow: 0 4px 12px rgba(7, 19, 26, 0.35); border: 1px solid var(--border); transition: border-color 0.15s ease, transform 0.15s ease; }
+.card:hover { border-color: var(--border-hover); }
 
-.controls { display:flex; gap:12px; margin-top:8px; flex-wrap: wrap; }
+.controls { display: flex; gap: 12px; margin-top: 8px; flex-wrap: wrap; }
 
-.btn { background:transparent; border:1px solid rgba(255,255,255,0.06); padding:8px 12px; color:var(--accent); border-radius:8px; cursor:pointer; }
-.btn.ghost { color:var(--muted); border-style:dashed; }
+.btn { background: transparent; border: 1px solid var(--border-hover); padding: 8px 14px; color: var(--accent); border-radius: 8px; cursor: pointer; font-weight: 500; transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease; }
+.btn:hover { background: var(--glass); border-color: var(--accent); }
+.btn.ghost { color: var(--muted); border-style: dashed; border-color: var(--border); }
+.btn.ghost:hover { color: var(--text); border-color: var(--border-hover); }
 
-.grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(180px,1fr)); gap:18px; margin-top:18px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 18px; margin-top: 18px; }
 
-.card-poster { position:relative; border-radius:10px; overflow:hidden; height:240px; display:flex; align-items:center; justify-content:center; background:linear-gradient(180deg,#061826,#03111b); }
-.card-poster img { max-width:100%; max-height:100%; width:auto; height:auto; display:block; margin:0 auto; object-fit:contain; transition: filter .2s ease; }
+.card-poster { position: relative; border-radius: 10px; overflow: hidden; height: 240px; display: flex; align-items: center; justify-content: center; background: var(--poster-bg); }
+.card-poster img { width:100%; height:100%; display:block; object-fit:cover; transition: filter .2s ease; }
 .card-poster img.bw { filter: grayscale(100%); opacity:0.7; }
 
 .watching-dot {
   position: absolute;
-  top: -4px; /* Adjust as needed */
-  right: -4px; /* Adjust as needed */
-  width: 30px;
-  height: 30px;
-  background-color: rgb(220, 0, 0); /* Bright red color */
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  background-color: #22c55e;
   border-radius: 50%;
-  border: 2px solid var(--card-bg-color, #2c3e50); /* A border in the card's background color to make it visible against any poster */
-  box-shadow: 0 0 4px rgba(0, 0, 0, 0.4);
-  z-index: 10; /* Ensure it's above the image */
+  border: 2px solid var(--card-bg-color, #183b4c);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+  z-index: 10;
 }
 
 .badge { position:absolute; left:10px; top:10px; background:rgba(0,0,0,0.6); padding:6px 8px; border-radius:999px; font-weight:600; color: #fff; font-size:12px; border:1px solid rgba(255,255,255,0.04); }
@@ -67,7 +75,7 @@ header { display:flex; gap:16px; align-items:center; padding:16px 24px; backgrou
 /* modal styles */
 .modal { position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(0,0,0,0.65); z-index:2000; padding:20px; }
 .modal.hidden { display:none; }
-.modal-content { background:#071226; padding:20px; border-radius:12px; width:100%; max-width:860px; color:#e6eef8; position:relative; max-height:90vh; overflow-y:auto; }
+.modal-content { background:var(--bg-secondary); border:1px solid var(--border); padding:20px; border-radius:12px; width:100%; max-width:860px; color:var(--text); position:relative; max-height:90vh; overflow-y:auto; }
 .modal-close { position:absolute; right:12px; top:12px; background:transparent; border:0; color:#fff; font-size:24px; cursor:pointer; width:32px; height:32px; display:flex; align-items:center; justify-content:center; }
 .modal-close:hover { background:rgba(255,255,255,0.1); border-radius:6px; }
 
@@ -128,6 +136,7 @@ header { display:flex; gap:16px; align-items:center; padding:16px 24px; backgrou
 /* Games page — game cards reuse .card / .card-poster, year shown below title */
 .game-year { margin-top:4px; }
 .games-grid { display:grid; grid-template-columns: repeat(3, 1fr); gap:18px; margin-top:18px; }
+.games-grid .card-poster { height: 290px; }
 @media (max-width:900px) { .games-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width:560px) { .games-grid { grid-template-columns: 1fr; } }
 

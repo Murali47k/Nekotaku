@@ -3829,6 +3829,12 @@
       "name": "GothamChess",
       "url": "https://www.youtube.com/@GothamChess/videos",
       "poster": "/posters/channels/gothamchess.jpg"
+    },
+    {
+      "id": 1796999782676,
+      "name": "Nathan Doan Comedy",
+      "url": "https://www.youtube.com/@nathandoancomedy/videos",
+      "poster": "/posters/channels/nathan.jpg"
     }
   ],
   "games": [

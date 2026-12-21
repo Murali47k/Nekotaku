@@ -2017,7 +2017,7 @@ async function initMusicPage() {
       const title = (song.title || '').toLowerCase();
       const artist = (song.artist || '').toLowerCase();
       return title.includes(query) || artist.includes(query);
-    }).slice(0, 5);
+    }).slice(0, 10);
 
     if (query && filtered.length === 0) return;
 
@@ -2028,8 +2028,8 @@ async function initMusicPage() {
     const head = document.createElement('div');
     head.className = 'year-head';
     head.innerHTML = `
-      <h3>${escapeHtml(category)} <span class="small" style="opacity:0.65;">(Top 5)</span></h3>
-      <button class="btn" onclick="pages.editMusicCategory('${escapeHtml(category)}')">Edit Top 5</button>
+      <h3>${escapeHtml(category)} <span class="small" style="opacity:0.65;">(Top 10)</span></h3>
+      <button class="btn" onclick="pages.editMusicCategory('${escapeHtml(category)}')">Edit Top 10</button>
     `;
     section.appendChild(head);
 
@@ -2075,7 +2075,7 @@ function searchMusic(value) {
 
 async function editMusicCategory(category) {
   const musicData = await api.getMusic();
-  const current = Array.isArray(musicData?.[category]) ? musicData[category].slice(0, 5) : [];
+  const current = Array.isArray(musicData?.[category]) ? musicData[category].slice(0, 10) : [];
 
   const backdrop = document.createElement('div');
   backdrop.className = 'modal-backdrop';
@@ -2085,7 +2085,7 @@ async function editMusicCategory(category) {
   modal.className = 'card';
   modal.style.cssText = 'width:100%;max-width:640px;max-height:85vh;overflow-y:auto;padding:20px;';
 
-  const rowsHtml = Array.from({ length: 5 }, (_, i) => {
+  const rowsHtml = Array.from({ length: 10 }, (_, i) => {
     const s = current[i] || {};
     return `
       <div style="border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:10px;margin-bottom:10px;">
@@ -2102,7 +2102,7 @@ async function editMusicCategory(category) {
 
   modal.innerHTML = `
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
-      <h3 style="margin:0;">Edit ${escapeHtml(category)} (Top 5)</h3>
+      <h3 style="margin:0;">Edit ${escapeHtml(category)} (Top 10)</h3>
       <button class="btn ghost" id="music-modal-close">Close</button>
     </div>
     ${rowsHtml}
@@ -2127,7 +2127,7 @@ async function editMusicCategory(category) {
     const posters = modal.querySelectorAll('.music-edit-poster');
 
     const songs = [];
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < 10; i++) {
       const title = titles[i].value.trim();
       if (!title) continue;
       songs.push({

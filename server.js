@@ -625,7 +625,7 @@ app.get('/api/music', (req, res) => {
 app.put('/api/music/:category', (req, res) => {
   const db = readDB();
   const category = req.params.category;
-  const songs = Array.isArray(req.body?.songs) ? req.body.songs.slice(0, 5) : [];
+  const songs = Array.isArray(req.body?.songs) ? req.body.songs.slice(0, 10) : [];
   db.music = db.music || {};
   db.music[category] = songs.map(s => ({
     title: String(s.title || '').trim(),

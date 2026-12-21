@@ -1644,7 +1644,7 @@
       "originalTitle": "Pokemon Horizon",
       "mal_id": 53876,
       "poster": "/posters/anime/53876.jpg",
-      "episodes_watched": 160,
+      "episodes_watched": 162,
       "total_episodes": null,
       "finished": true,
       "year": "2024",
@@ -3988,7 +3988,7 @@
     {
       "id": "1795449415476",
       "title": "Pokemon X",
-      "yearPlayed": "2026-27",
+      "yearPlayed": "2026",
       "poster": "/posters/games/x.webp",
       "addedAt": "2026-11-23T15:56:55.476Z"
     }

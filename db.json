@@ -1449,7 +1449,7 @@
       "originalTitle": "Black Clover",
       "mal_id": 34572,
       "poster": "/posters/anime/34572.jpg",
-      "episodes_watched": 182,
+      "episodes_watched": 183,
       "total_episodes": null,
       "finished": false,
       "year": "2026",
@@ -3991,6 +3991,13 @@
       "yearPlayed": "2026",
       "poster": "/posters/games/x.webp",
       "addedAt": "2026-11-23T15:56:55.476Z"
+    },
+    {
+      "id": "1798036341867",
+      "title": "Pokemon Black 2",
+      "yearPlayed": "2026-27",
+      "poster": "/posters/games/black2.webp",
+      "addedAt": "2026-12-23T14:32:21.867Z"
     }
   ],
   "music": {

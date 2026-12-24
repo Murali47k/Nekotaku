@@ -4008,7 +4008,61 @@
         "title": "Bob Lennon",
         "artist": "Naoki Urasawa",
         "yearDiscovered": "2020",
-        "poster": "bob_lennon.jpg"
+        "poster": "/posters/music/japanese/bob_lennon.webp"
+      },
+      {
+        "title": "I Wanna Be...",
+        "artist": "Spyair",
+        "yearDiscovered": "2023",
+        "poster": "/posters/music/japanese/i_wanna_be.webp"
+      },
+      {
+        "title": "Ao No Waltz",
+        "artist": "Eve",
+        "yearDiscovered": "2023",
+        "poster": "/posters/music/japanese/eve.webp"
+      },
+      {
+        "title": "悪魔の子 - Akuma no Ko",
+        "artist": "Ai Higuchi",
+        "yearDiscovered": "2023",
+        "poster": "/posters/music/japanese/akuma_no_ko.webp"
+      },
+      {
+        "title": "カラー・リリィの恋文 - Love Letter From Calla Lily",
+        "artist": "Kami wa saikoro wo furanai",
+        "yearDiscovered": "2022",
+        "poster": "/posters/music/japanese/lily.webp"
+      },
+      {
+        "title": "Tranquility",
+        "artist": "SawanoHiroyuki[nZk]:Anly",
+        "yearDiscovered": "2024",
+        "poster": "/posters/music/japanese/tranquility.webp"
+      },
+      {
+        "title": "怪獣 - Kaiju",
+        "artist": "Sakanaction",
+        "yearDiscovered": "2025",
+        "poster": "/posters/music/japanese/kaiju.webp"
+      },
+      {
+        "title": "Blue Bird",
+        "artist": "Kobukuro",
+        "yearDiscovered": "2025",
+        "poster": "/posters/music/japanese/blue_bird.webp"
+      },
+      {
+        "title": "Out of Control",
+        "artist": "Nothing's Carved In Stone",
+        "yearDiscovered": "2021",
+        "poster": "/posters/music/japanese/out_of_control.webp"
+      },
+      {
+        "title": "Mukanjiyo",
+        "artist": "Survive Said The Prophet",
+        "yearDiscovered": "2021",
+        "poster": "/posters/music/japanese/mukanjiyo.webp"
       }
     ],
     "Chinese": [],
